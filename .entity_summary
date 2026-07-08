@@ -1,0 +1,3 @@
+- Trainer (trainer): vorname[string/text], nachname[string/text], email[string/email], telefon[string/tel], qualifikationen[string/textarea]
+- Kursplan (kursplan): kursname[string/text], wochentag[lookup/select], startzeit[string/text], endzeit[string/text], raum[string/text], max_teilnehmer[number], trainer[applookup/select], status[lookup/radio], hinweise[string/textarea]
+  → trainer links to app_id 6a4e544931b3d9370d6867ea

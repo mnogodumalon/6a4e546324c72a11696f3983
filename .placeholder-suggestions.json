@@ -1,0 +1,20 @@
+{
+  "TrainerDialog.tsx": {
+    "vorname":           "z. B. Max",
+    "nachname":          "z. B. Müller",
+    "email":             "max@fitnessclub.de",
+    "telefon":           "z. B. +49 123 456789",
+    "qualifikationen":   "Zertifikate, Spezialausbildungen, besondere Hinweise..."
+  },
+  "KursplanDialog.tsx": {
+    "kursname":          "z. B. Yoga Anfänger",
+    "wochentag":         "Welcher Wochentag?",
+    "startzeit":         "z. B. 09:00",
+    "endzeit":           "z. B. 10:00",
+    "raum":              "z. B. Studio 1",
+    "max_teilnehmer":    "z. B. 20",
+    "trainer":           "Trainer auswählen",
+    "status":            "Status des Kurses",
+    "hinweise":          "Besonderheiten, Raumausstattung, Hinweise..."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "entities": {
+    "Trainer": {
+      "placeholders_set": 5,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Reine Stammdaten (Name, Kontakt, Qualifikationen) ohne Berechnung oder logische Defaults"
+    },
+    "Kursplan": {
+      "placeholders_set": 9,
+      "defaults_keys": [
+        "wochentag",
+        "status"
+      ],
+      "computed_keys": [],
+      "reason": "Kursplanung mit Status und Wochentag — keine numerischen Berechnungen, Kapazität ist Stammdatum. Zeit-Felder sind Text (keine Date-Differenzen)"
+    }
+  }
+}
